@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Guilherme Jubé Pires, desenvolvedor em Portugal">
+<style>
+.s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.l{stroke-dasharray:900;stroke-dashoffset:900;animation:d 2.4s ease-out forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;stroke-dashoffset:0}}
+</style>
+<rect width="1200" height="300" rx="16" fill="#0b0f14"/>
+<g stroke="#1c2530"><path d="M0 75H1200M0 150H1200M0 225H1200"/></g>
+<g stroke="#2f7d55" stroke-width="2" fill="#2f7d55" opacity=".85">
+<path d="M760 190v60M800 165v70M840 180v55M880 135v80M920 140v55M960 100v75M1000 110v60M1040 70v75M1080 85v50M1120 45v70"/>
+<path d="M753 205h14v30h-14zM793 180h14v40h-14zM873 150h14v45h-14zM953 115h14v45h-14zM1033 85h14v45h-14zM1113 60h14v40h-14z"/>
+</g>
+<g stroke="#a4463f" stroke-width="2" fill="#a4463f" opacity=".85"><path d="M833 190h14v30h-14zM913 155h14v25h-14zM993 120h14v35h-14zM1073 95h14v25h-14z"/></g>
+<path class="l" d="M740 240L800 200 840 207 880 170 920 168 960 138 1000 138 1040 105 1080 108 1150 62" fill="none" stroke="#5ee6a0" stroke-width="3"/>
+<text class="m" x="64" y="88" font-size="20" fill="#5ee6a0">&gt; jubezola</text>
+<text class="s" x="62" y="160" font-size="56" font-weight="700" fill="#f0f4f8">Guilherme Jubé Pires</text>
+<text class="s" x="64" y="208" font-size="24" fill="#9aa7b5">Aplicações web e automação</text>
+<text class="m" x="64" y="254" font-size="17" fill="#6b7886">Portugal</text>
+</svg>
